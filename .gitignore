@@ -1,0 +1,7 @@
+# Sensitive/local files
+settings.json
+settings_backup.json
+
+# Zed local state
+conversations/
+prompts/
